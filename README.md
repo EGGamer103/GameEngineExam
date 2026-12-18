@@ -9,3 +9,6 @@ enemy death notifies the and provides that enemies points to the player, and the
 Object Pooling: I don't believe dirty flag is anywhere, but as I mentioned my singleton automatically pool any objects created using the factories I've set up
 
 Plugin: I am using the plugin Dotween, since it was simple enough to learn and provided more than enough versatility to the project
+
+References: past projects, personal smaller projects, a set of scripts written preemptively earlier this week and https://github.com/chonky-gator/gator-logic
+Unity object pool documentation
