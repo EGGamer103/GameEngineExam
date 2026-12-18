@@ -27,15 +27,6 @@ public abstract class Enemy : MonoBehaviour
     }
 
     //remember to remove this tomorrow
-    private void Update()
-    {
-        damageTimer += Time.deltaTime;
-        if (damageTimer >= 1f)
-        {
-            damageTimer -= 1f;
-            TakeDamage(10);
-        }
-    }
 
     public void Initialize(int maxHealth, GameObject prefab, int speed, int damage)
     {
@@ -52,6 +43,7 @@ public abstract class Enemy : MonoBehaviour
             rb.linearVelocity = Vector3.zero;
             rb.angularVelocity = Vector3.zero;
         }
+        Debug.Log($"Enemy initialized with MaxHealth: {MaxHealth}, Speed: {Speed}, Damage: {Damage}");
     }
 
     public void TakeDamage(int damage)
@@ -80,10 +72,5 @@ public abstract class Enemy : MonoBehaviour
         {
             Destroy(gameObject);
         }
-    }
-
-    protected void Move(Vector3 direction)
-    {
-
     }
 }

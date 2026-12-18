@@ -18,14 +18,14 @@ public class BulletFactory : ScriptableObject, IFactory<Bullet>
     public Bullet create(Vector3 position, Vector3 direction)
     {
         Quaternion rotation;
-        if (direction.sqrMagnitude > 0.001f)
-        {
-            rotation = Quaternion.LookRotation(direction);
-        }
-        else
-        {
+        //if (direction.sqrMagnitude > 0.001f)
+        //{
+        //    rotation = Quaternion.LookRotation(direction);
+        //}
+        //else
+        //{
             rotation = Quaternion.identity;
-        }
+        //}
 
         Bullet instance = PoolManager.Instance.Spawn(bulletPrefab, position, rotation);
         instance.Initialize(direction, speed, lifetime, damage, bulletPrefab.gameObject);

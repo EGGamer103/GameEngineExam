@@ -66,7 +66,7 @@ public class PlayerController : MonoBehaviour
         Vector3 moveDir = (thirdPersonCamera.FlatForward * clampedInput.z) +
                           (thirdPersonCamera.FlatRight * clampedInput.x);
 
-        rb.linearVelocity = new Vector3(moveDir.x * moveSpeed, rb.linearVelocity.y, moveDir.z * moveSpeed);
+        rb.linearVelocity = new Vector3(moveDir.x * moveSpeed, rb.linearVelocity.y, 0);
 
         if (moveDir.sqrMagnitude > 0.01f)
         {

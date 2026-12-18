@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5eaeeae87f4d6748926634fe8a74dfd, type: 3}
   m_Name: Type1
   m_EditorClassIdentifier: 
-  enemyPrefab: {fileID: 3966943302991679641, guid: 18fa147482c72204e90da86d5fe14709, type: 3}
+  enemyPrefab: {fileID: -1088849879299220937, guid: 18fa147482c72204e90da86d5fe14709, type: 3}
   startingHealth: 2
   speed: 5
   damage: 10
