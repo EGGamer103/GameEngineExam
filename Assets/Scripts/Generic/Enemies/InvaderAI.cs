@@ -16,6 +16,8 @@ public class InvaderAI : Enemy
     private void Awake()
     {
         shotDelay = Random.Range(3f, 5f);
+        leftBoundary = GameObject.Find("LeftBoundary").transform;
+        rightBoundary = GameObject.Find("RightBoundary").transform;
     }
     // Update is called once per frame
     void Update()

@@ -183,7 +183,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 462997d53e81a96429025285f505ece4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  deathClip: {fileID: 0}
+  deathClip: {fileID: 8300000, guid: 5fa1dc36941284d49ae800836e1f32e3, type: 3}
 --- !u!114 &844112331883575977
 MonoBehaviour:
   m_ObjectHideFlags: 0
