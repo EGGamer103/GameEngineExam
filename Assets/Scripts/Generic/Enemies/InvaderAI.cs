@@ -4,10 +4,12 @@ using UnityEngine;
 
 public class InvaderAI : Enemy
 {
-    [SerializeField] private bool movingRight;
+    [SerializeField] public bool movingRight;
     [SerializeField] private float shotDelay;
     [SerializeField] private BulletFactory bulletFactory;
     [SerializeField] private Transform bulletSpawnPoint;
+    [SerializeField] private Transform leftBoundary;
+    [SerializeField] private Transform rightBoundary;
     private float moveTimer;
     private float shotTimer;
 
@@ -43,10 +45,30 @@ public class InvaderAI : Enemy
         if (movingRight)
         {
             transform.position += Vector3.right * 2;
+            if (transform.position.x >= rightBoundary.position.x && rightEnemy == null)
+            {
+                movingRight = false;
+                transform.position += Vector3.back * 2;
+            }
+            if (rightEnemy != null && !rightEnemy.GetComponent<InvaderAI>().movingRight)
+            {
+                movingRight = false;
+                transform.position += Vector3.back * 2;
+            }
         }
         else
         {
             transform.position += Vector3.left * 2;
+            if (transform.position.x <= leftBoundary.position.x)
+            {
+                movingRight = true;
+                transform.position += Vector3.back * 2;
+            }
+            if (leftEnemy != null && !leftEnemy.GetComponent<InvaderAI>().movingRight)
+            {
+                movingRight = false;
+                transform.position += Vector3.back * 2;
+            }
         }
     }
 

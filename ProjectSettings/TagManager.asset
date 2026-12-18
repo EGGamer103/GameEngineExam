@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Enemy
   - Bullet
+  - Left
+  - Right
   layers:
   - Default
   - TransparentFX

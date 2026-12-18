@@ -12,6 +12,9 @@ public abstract class Enemy : MonoBehaviour
     public int Damage { get; private set; }
     public int points { get; private set; }
 
+    protected Enemy leftEnemy;
+    protected Enemy rightEnemy;
+
     public event Action OnDeath;
 
     private GameObject originPrefab;
@@ -37,6 +40,15 @@ public abstract class Enemy : MonoBehaviour
         Speed = speed;
         Damage = damage;
         isDead = false;
+
+        if (Physics.Raycast(transform.position, Vector3.left, out RaycastHit hitInfoLeft))
+        {
+            leftEnemy = hitInfoLeft.collider.GetComponent<Enemy>();
+        }
+        if (Physics.Raycast(transform.position, Vector3.right, out RaycastHit hitInfoRight))
+        {
+            rightEnemy = hitInfoRight.collider.GetComponent<Enemy>();
+        }
 
         if (rb != null)
         {

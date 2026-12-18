@@ -136,7 +136,7 @@ SphereCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 768
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
@@ -212,4 +212,6 @@ MonoBehaviour:
   movingRight: 0
   shotDelay: 0
   bulletFactory: {fileID: 11400000, guid: 6bf06ff0833c6054f97c4344220b2252, type: 2}
-  bulletSpawnPoint: {fileID: 0}
+  bulletSpawnPoint: {fileID: 8243903735941297482}
+  leftBoundary: {fileID: 0}
+  rightBoundary: {fileID: 0}
